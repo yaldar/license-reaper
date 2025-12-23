@@ -1,0 +1,23 @@
+{
+  "name": "license-reaper-app",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "lint": "./node_modules/.bin/eslint src/**/* || npm run --silent lint:fix",
+    "lint:fix": "./node_modules/.bin/eslint src/**/* --fix",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@forge/api": "^2.10.0",
+    "@forge/bridge": "^5.10.1",
+    "@forge/react": "^11.9.0",
+    "@forge/resolver": "^1.4.1"
+  },
+  "devDependencies": {
+    "@babel/preset-react": "^7.28.5",
+    "eslint": "^8.34.0",
+    "eslint-plugin-react-hooks": "^4.6.0"
+  }
+}

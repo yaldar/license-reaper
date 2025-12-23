@@ -1,0 +1,31 @@
+modules:
+  jira:adminPage:
+    - key: reaper-dashboard
+      resource: main-resource
+      render: native
+      resolver:
+        function: resolver-function
+      title: License Reaper
+  scheduledTrigger:
+    - key: reaper-trigger
+      function: reaper-worker
+      interval: day
+  function:
+    - key: resolver-function
+      handler: resolvers.handler
+    - key: reaper-worker
+      handler: triggers.scheduledTrigger
+    - key: reaper-run-now
+      handler: triggers.runReaperManual
+resources:
+  - key: main-resource
+    path: src/frontend
+permissions:
+  scopes:
+    - read:jira-user
+    - manage:jira-configuration
+    - storage:app
+app:
+  runtime:
+    name: nodejs22.x
+  id: ari:cloud:ecosystem::app/38ce8795-ac1d-46d7-9ede-32ef6730fba0
