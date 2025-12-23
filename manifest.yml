@@ -3,8 +3,6 @@ modules:
     - key: reaper-dashboard
       resource: main-resource
       render: native
-      resolver:
-        function: resolver-function
       title: License Reaper
   scheduledTrigger:
     - key: reaper-trigger
@@ -19,13 +17,20 @@ modules:
       handler: triggers.runReaperManual
 resources:
   - key: main-resource
-    path: src/frontend
+    path: src/frontend/index.jsx
 permissions:
   scopes:
     - read:jira-user
     - manage:jira-configuration
+    - write:group:jira
+    - delete:group:jira
+    - read:group:jira
     - storage:app
+    - write:jira-work
+    - read:jira-work
 app:
+  licensing:
+    enabled: true
   runtime:
     name: nodejs22.x
   id: ari:cloud:ecosystem::app/38ce8795-ac1d-46d7-9ede-32ef6730fba0
