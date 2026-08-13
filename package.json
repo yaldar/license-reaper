@@ -10,14 +10,14 @@
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
-    "@forge/api": "^2.10.0",
-    "@forge/bridge": "^5.10.1",
-    "@forge/react": "^11.9.0",
-    "@forge/resolver": "^1.4.1"
+    "@forge/api": "^8.0.3",
+    "@forge/bridge": "^6.2.0",
+    "@forge/react": "^12.1.1",
+    "@forge/resolver": "^2.0.0"
   },
   "devDependencies": {
-    "@babel/preset-react": "^7.28.5",
-    "eslint": "^8.34.0",
-    "eslint-plugin-react-hooks": "^4.6.0"
+    "@babel/preset-react": "^8.0.1",
+    "eslint": "^10.8.1",
+    "eslint-plugin-react-hooks": "^7.1.1"
   }
 }
